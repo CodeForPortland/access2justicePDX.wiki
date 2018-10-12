@@ -1,1 +1,1 @@
-[Main](https://github.com/CodeForPortland/access2justicePDX/wiki/Access2Justice-Wiki)
+[Main](https://github.com/CodeForPortland/access2justicePDX/wiki)
