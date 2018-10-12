@@ -13,5 +13,9 @@
 | Data Management (Back End Stores) | TBA | Planning | TBA | TBA |
 | Networks and Hosting | CI | Initializing | TBA | [Rex](iamrexdev@gmail.com) |
 
-# Contribution Guid [STUB]
+# Contribution Guide [STUB]
+
+# Slack Channel
+
+Send a message to [Rex](iamrexdev@gmail.com) to get added to our Slack conversations.
 
